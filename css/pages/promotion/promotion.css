@@ -1,0 +1,144 @@
+.promotion::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 70px;
+  background-image: url(../../../images/photo/black-effect.png);
+  background-repeat: repeat-x;
+}
+
+.promotion::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 70px;
+  background-image: url(../../../images/photo/black-effect\ reverse.png);
+  background-repeat: repeat-x;
+}
+
+.promotion {
+  position: relative;
+  margin-top: 70px;
+  background-color: #000000;
+}
+
+.promotion__container {
+  display: flex;
+  padding-top: 85px;
+}
+
+.promotion__text {
+  display: flex;
+  flex-direction: column;
+  gap: 39px;
+}
+
+.promotion__title {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  color: #ffffff;
+  font-size: 62px;
+}
+
+.promotion__text p {
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.promotion__title-blue {
+  color: #52bedc;
+}
+
+.promotion__form {
+  padding-top: 98px;
+  display: flex;
+  flex-direction: column;
+  background-color: transparent;
+  gap: 35px;
+}
+
+.promotion__form__name {
+  display: block;
+  width: 100%;
+  font-weight: 300;
+  border: none;
+  font-size: 18px;
+  line-height: 21px;
+  padding: 11px;
+  padding-left: 0;
+  color: #fff;
+  border-bottom: 1px solid #777777;
+  margin-bottom: 26px;
+  background-color: transparent;
+}
+
+.promotion__form__email {
+  display: block;
+  width: 100%;
+  font-weight: 300;
+  border: none;
+  font-size: 18px;
+  line-height: 21px;
+  padding: 11px;
+  padding-left: 0;
+  color: #fff;
+  border-bottom: 1px solid #777777;
+  margin-bottom: 26px;
+  background-color: transparent;
+}
+
+.file-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+  border: 1px dashed #777;
+  padding: 40px;
+  margin-bottom: 32px;
+  cursor: pointer;
+  width: 460px;
+}
+
+.file-label h3 {
+  display: inline-block;
+  margin-bottom: 5px;
+  font-weight: 300;
+  font-size: 18px;
+  border-bottom: 1px solid var(--light-color);
+}
+
+.file-label p {
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 14px;
+}
+
+.file-input {
+  opacity: 0;
+}
+
+.file-input-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.promotion__btn button {
+  color: #000000;
+  background-color: #f8f200;
+  width: 192px;
+  height: 59px;
+  text-align: center;
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.promotion__images {
+  padding-top: 200px;
+  padding-left: 32px;
+}

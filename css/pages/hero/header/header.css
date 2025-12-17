@@ -1,0 +1,10 @@
+.header__container{
+    margin-top: 20px;
+    display: flex;
+    gap: 605px;
+}
+
+.header__socials{
+    display: flex;
+    gap: 40px;
+}
